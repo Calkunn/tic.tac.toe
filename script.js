@@ -12,7 +12,7 @@ const PLAYER = {
     HUMAN : "X", 
     COMPUTER : "O"
 };
-const  drawResult = {DRAW : "DRAW"};
+const  resultDraw = {DRAW : "DRAW"};
 const difficulty = {
     EASY : "easy",
     HARD : "hard"
