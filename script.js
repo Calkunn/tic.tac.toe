@@ -12,7 +12,7 @@ const PLAYER = {
     HUMAN : "X", 
     COMPUTER : "O"
 };
-const result = {DRAW : "DRAW"};
+const  drawResult = {DRAW : "DRAW"};
 const difficulty = {
     EASY : "easy",
     HARD : "hard"
@@ -136,7 +136,7 @@ function checkGameResult(){
             HighlightWinningCells(result.line);
             
         }
-        else if(result.winner === result.DRAW){
+        else if(result.winner === resultDraw.DRAW){
             statusText = "LET'S DO IT AGAIN"
             score.draw++;
             HighlightWinningCells(cells);
@@ -157,7 +157,7 @@ function evaluateBoard(currentBoard){
 
     if (!currentBoard.includes("")){
         return{
-            winner: result.DRAW, line: []
+            winner: resultDraw.DRAW, line: []
         }
     }
 
@@ -258,5 +258,5 @@ function HighlightWinningCells(line){
 function updateScoreBoard(){
     playerScore.textContent = String(score.player).padStart(2, '0');
     drawScore.textContent = String(score.draw).padStart(2, '0');
-    computerScore.textContent = String(score.draw).padStart(2,'0');
+    computerScore.textContent = String(score.computer).padStart(2,'0');
 }
