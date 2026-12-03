@@ -12,7 +12,7 @@ const PLAYER = {
     HUMAN : "X", 
     COMPUTER : "O"
 };
-const  resultDraw = {DRAW : "DRAW"};
+const resultDraw = {DRAW : "DRAW"};
 const difficulty = {
     EASY : "easy",
     HARD : "hard"
@@ -137,9 +137,8 @@ function checkGameResult(){
             
         }
         else if(result.winner === resultDraw.DRAW){
-            statusText = "LET'S DO IT AGAIN"
+            statusText.textContent = "LET'S DO IT AGAIN"
             score.draw++;
-            HighlightWinningCells(cells);
         }
 
         updateScoreBoard();
