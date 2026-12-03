@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, intial-scale=1.0"/>
+        <title>Tic Tac Toe</title>
+        <link rel="stylesheet" href="style.css"/>
+    </head>
+    <body>
+        <main class="case">
+            <span class="baut satu"></span>
+            <span class="baut dua"></span>
+            <span class="baut tiga"></span>
+            <span class="baut empat"></span>
+        
+            <header class="header">
+                <div>
+                    <h1>TIC.TAC.TOE</h1>
+                </div>
+                <div class="switchContainer">
+                    <div class="switchLabel">
+                        <span id="labelhard" class="switchText active">HARD</span>
+                        <span id="labelEasy" class="switchText">EASY</span> 
+                    </div>
+                    <div class="switch">
+                        <button type="button" id="difficultyButton"  aria-label="Difficulty Toggle" class="rockerBtn hard">
+                            <span class="arrow up">▲</span>
+                            <span class="arrow down">▼</span>
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <section class="screen">
+                <div class="scoreboard">
+
+                    <div class="scoreItem">
+                        <span class="label">YOU [X]</span>
+                        <span class="value" id="scorePlayer">00</span>
+                    </div>
+
+                    <div class="scoreDivider"></div>
+                    <div class="scoreItem">
+                        <span class="label">DRAW</span>
+                        <span class="value" id="scoreDraw">00</span>
+                    </div>
+
+                    <div class="scoreDivider"></div>
+                    <div class="scoreItem">
+                        <span class="label">PC (O)</span>
+                        <span class="value" id="scoreAI" >00</span>
+                    </div>
+                </div>
+                
+                <div class="statusBar"> 
+                    <p id="status" class="status">YOUR TURN</p>
+                </div>
+            </section>
+
+            <div class="boardOuter">
+                <section class="board" id="board" aria-label="Tic-Tac-Toe Board">
+                    <button class="cell" data-index="0"></button>
+                    <button class="cell" data-index="1"></button>
+                    <button class="cell" data-index="2"></button>
+                    <button class="cell" data-index="3"></button>
+                    <button class="cell" data-index="4"></button>
+                    <button class="cell" data-index="5"></button>
+                    <button class="cell" data-index="6"></button>
+                    <button class="cell" data-index="7"></button>
+                    <button class="cell" data-index="8"></button>
+                </section>
+            </div>
+
+            <button class="tectileButton" id="restartButton">
+                <span>RESTART GAME</span>
+            </button>
+        </main>
+
+        <script src="script.js"></script>
+
+    </body>
+
+</html>
